@@ -1,0 +1,44 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environments
+
+venv/
+.venv/
+myvenv/
+
+# IDE
+
+.idea/
+.vscode/
+
+# Pytest
+
+.pytest_cache/
+
+# Logs
+
+logs/
+*.log
+
+# Screenshots
+
+screenshots/
+
+# Downloads
+
+*.pdf
+*.xlsx
+
+# Config Secrets
+
+config/config.json
+
+# OS Files
+
+.DS_Store
+Thumbs.db
