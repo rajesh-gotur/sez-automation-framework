@@ -373,3 +373,21 @@ pytest tests/test_print_boe.py -v -s
 
 ```
 ```
+## Key Automation Challenges Solved
+
+This framework addresses several real-world web automation challenges:
+
+* CAPTCHA-based authentication using OCR.
+* Dynamic DriverJS onboarding popups.
+* JavaScript overlays blocking Selenium clicks.
+* Unexpected browser alerts during login.
+* Read-only and non-interactable fields in headless execution.
+* Dynamic request-based search workflows.
+* iFrame-based print dialogs.
+* Multi-tab browser handling.
+* Automated PDF generation using Chrome DevTools Protocol (CDP).
+* Headless browser execution support.
+* Structured logging with timestamps and severity levels.
+
+These solutions make the framework robust for enterprise-style web automation scenarios.
+
